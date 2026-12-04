@@ -1,0 +1,40 @@
+{
+  "organizacion": "Operadora Logística de Distribución Regional de Cargas Generales",
+  "bases": [
+    {
+      "id_base": "BAS01",
+      "denominacion": "Campana",
+      "localidad": "Campana",
+      "provincia": "Buenos Aires",
+      "funcion": "Sede central y corredor industrial"
+    },
+    {
+      "id_base": "BAS02",
+      "denominacion": "Avellaneda",
+      "localidad": "Avellaneda",
+      "provincia": "Buenos Aires",
+      "funcion": "Distribución metropolitana sur"
+    },
+    {
+      "id_base": "BAS03",
+      "denominacion": "San Martín",
+      "localidad": "General San Martín",
+      "provincia": "Buenos Aires",
+      "funcion": "Distribución norte y oeste AMBA"
+    },
+    {
+      "id_base": "BAS04",
+      "denominacion": "La Plata",
+      "localidad": "La Plata",
+      "provincia": "Buenos Aires",
+      "funcion": "Servicios sur y sudeste bonaerense"
+    },
+    {
+      "id_base": "BAS05",
+      "denominacion": "Mar del Plata",
+      "localidad": "General Pueyrredón",
+      "provincia": "Buenos Aires",
+      "funcion": "Distribución regional costa atlántica"
+    }
+  ]
+}

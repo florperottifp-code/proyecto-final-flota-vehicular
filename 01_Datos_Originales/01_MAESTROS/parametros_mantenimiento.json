@@ -1,0 +1,30 @@
+{
+  "unidades": {
+    "distancia": "km",
+    "combustible": "litros",
+    "carga": "kg",
+    "moneda": "ARS"
+  },
+  "mantenimiento": {
+    "UTILITARIO": {
+      "intervalo_dias": 65,
+      "intervalo_km": 14000
+    },
+    "MEDIANO": {
+      "intervalo_dias": 70,
+      "intervalo_km": 17000
+    },
+    "PESADO": {
+      "intervalo_dias": 75,
+      "intervalo_km": 22000
+    }
+  },
+  "horario": {
+    "lunes_viernes": "07:00-19:00",
+    "sabado": "07:00-13:00",
+    "domingo": "sin jornada planificada"
+  },
+  "criterio_disponibilidad": "Horas inmovilizadas dentro de la jornada prevista sobre horas programadas; en servicio se considera disponible para operar",
+  "consumo": "Litros cargados no equivalen necesariamente al consumo del mismo periodo. Analizar intervalos entre cargas completas y lecturas de odometro.",
+  "cargas": "Las cargas parciales no deben interpretarse como consumo exacto del intervalo anterior."
+}
