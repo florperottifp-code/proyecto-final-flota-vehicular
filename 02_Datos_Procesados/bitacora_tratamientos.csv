@@ -1,0 +1,33 @@
+﻿tabla,columna,regla,registros
+entregas,en_plazo,Recalculado: fecha_entrega <= fecha_comprometida,172
+viajes,tipo_recorrido,Carga total = 0 kg,14
+viajes,id_base_origen,Base de referencia del vehículo,79
+viajes,origen,Denominación de la base de origen,67
+viajes,estado,Único estado de la extracción,82
+ordenes_trabajo,tipo_orden,Criticidad PROGRAMADA,1
+ordenes_trabajo,criticidad,Orden preventiva,2
+ordenes_trabajo,estado,Único estado de la extracción,2
+ordenes_trabajo,id_programacion,Vínculo inverso desde programación,3
+programacion_mantenimiento,id_orden_realizada,Vínculo inverso desde órdenes,6
+programacion_mantenimiento,estado,Tiene orden realizada,4
+programacion_mantenimiento,tipo_tarea,Único valor de la extracción,4
+historial_estados_vehiculos,estado,Orden preventiva asociada,10
+historial_estados_vehiculos,estado,Orden correctiva asociada,4
+historial_estados_vehiculos,estado,Intervalo idéntico a un viaje,368
+historial_estados_vehiculos,estado,Sin orden y sin viaje,28
+cargas_combustible,tipo_combustible,Toda la flota es DIESEL,23
+lecturas_odometro,origen_lectura,Único origen de la extracción,263
+incidencias_operativas,estado,Único estado de la extracción,52
+gastos_operativos,id_base,Base de referencia del vehículo,212
+gastos_operativos,categoria_costo,Origen: carga de combustible,32
+gastos_operativos,categoria_costo,Origen: orden preventiva,21
+gastos_operativos,categoria_costo,Origen: orden correctiva,14
+gastos_operativos,importe_ars,Importe del documento de origen,49
+entregas,estado,Sin dato recuperable,159
+incidencias_operativas,tipo_incidencia,Sin dato recuperable,50
+servicios_comerciales,estado,Sin dato recuperable,135
+servicios_comerciales,tipo_carga,Sin dato recuperable,132
+viajes,tipo_recorrido,Sin dato recuperable,75
+cargas_combustible,tipo_carga,Sin dato recuperable,17
+ordenes_trabajo,criticidad,Sin dato recuperable,2
+gastos_operativos,categoria_costo,Sin dato recuperable,175

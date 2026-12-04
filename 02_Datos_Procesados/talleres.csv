@@ -1,0 +1,31 @@
+﻿id_taller,denominacion,id_base_referencia,tipo_taller
+TAL001,Taller Logística 1,BAS01,PROPIO
+TAL002,Taller Mecánica Vial 2,BAS02,PROPIO
+TAL003,Taller Logística 3,BAS03,PROPIO
+TAL004,Taller Mecánica Vial 4,BAS04,PROPIO
+TAL005,Taller Regional 5,BAS05,PROPIO
+TAL006,Taller Regional 6,BAS01,EXTERNO
+TAL007,Taller Automotor 7,BAS02,EXTERNO
+TAL008,Taller Regional 8,BAS03,EXTERNO
+TAL009,Taller Logística 9,BAS04,EXTERNO
+TAL010,Taller Automotor 10,BAS05,EXTERNO
+TAL011,Taller Automotor 11,BAS01,EXTERNO
+TAL012,Taller Logística 12,BAS02,EXTERNO
+TAL013,Taller Automotor 13,BAS03,EXTERNO
+TAL014,Taller Regional 14,BAS04,EXTERNO
+TAL015,Taller Automotor 15,BAS05,EXTERNO
+TAL016,Taller Automotor 16,BAS01,EXTERNO
+TAL017,Taller Regional 17,BAS02,EXTERNO
+TAL018,Taller Regional 18,BAS03,EXTERNO
+TAL019,Taller Mecánica Vial 19,BAS04,EXTERNO
+TAL020,Taller Regional 20,BAS05,EXTERNO
+TAL021,Taller Regional 21,BAS01,EXTERNO
+TAL022,Taller Regional 22,BAS02,EXTERNO
+TAL023,Taller Logística 23,BAS03,EXTERNO
+TAL024,Taller Automotor 24,BAS04,EXTERNO
+TAL025,Taller Regional 25,BAS05,EXTERNO
+TAL026,Taller Logística 26,BAS01,EXTERNO
+TAL027,Taller Logística 27,BAS02,EXTERNO
+TAL028,Taller Automotor 28,BAS03,EXTERNO
+TAL029,Taller Regional 29,BAS04,EXTERNO
+TAL030,Taller Logística 30,BAS05,EXTERNO
