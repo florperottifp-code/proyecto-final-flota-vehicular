@@ -33,4 +33,4 @@ Proyecto Final Integrador (nivel avanzado) · Autora: Florencia Perotti
 - Se separan datos, hallazgos, hipótesis, conclusiones y recomendaciones. Las relaciones observadas son asociaciones y no prueban causas.
 
 ## Herramientas
-Python (pandas, numpy, matplotlib), Jupyter en Visual Studio Code, Looker Studio, Markdown y GitHub. Se usó Claude (Anthropic) como asistente, según se detalla en la sección 6 del informe técnico.
+Python (pandas, numpy, matplotlib), Jupyter en Visual Studio Code, Looker Studio, Markdown, GitHub y Zoom. Se usó Claude (Anthropic) como asistente, según se detalla en la sección 6 del informe técnico.
