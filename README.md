@@ -11,7 +11,7 @@ Proyecto Final Integrador (nivel avanzado) · Autora: Florencia Perotti
 - **Dashboard ejecutivo (Looker Studio):** https://datastudio.google.com/reporting/0fbeae88-d544-43d4-ad59-8870314f6974
 - **Informe técnico:** [`04_Entregables/Informe_Tecnico.md`](04_Entregables/Informe_Tecnico.md)
 - **Notebook de análisis:** [`03_Notebook_Python/01_Analisis_Exploratorio.ipynb`](03_Notebook_Python/01_Analisis_Exploratorio.ipynb)
-- **Video ejecutivo:** presentado junto con la entrega.
+- **Video ejecutivo:** https://drive.google.com/drive/folders/114LEik7wh9c_OgVBeOwekGw-fqUg654e?usp=sharing
 
 ## Estructura del proyecto
 ```
